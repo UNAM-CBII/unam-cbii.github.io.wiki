@@ -15,3 +15,6 @@ En general, la velocidad de un proceso se define como la variación de una canti
 
 
 
+
+
+
